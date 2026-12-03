@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>My Portfolio</h2>
+        <ul>
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="todo.html">To-Do List</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <h1>Hello, I'm a Computer Science Student</h1>
+    <p>Welcome to my personal portfolio website.</p>
+    <a href="#about" class="btn">Explore More</a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a TY B.Sc. Computer Science student.
+        I am interested in web development, data analytics
+        and learning new technologies.
+    </p>
+</section>
+
+<section class="skills" id="skills">
+    <h2>My Skills</h2>
+    <div class="skill-list">
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Python</span>
+        <span>Power BI</span>
+        <span>SQL</span>
+    </div>
+</section>
+
+<!-- My Projects -->
+<section class="projects" id="projects">
+    <h2>My Projects</h2>
+    <p>Here are the projects I developed using web technologies.</p>
+
+    <div class="project-container">
+
+        <div class="project-card">
+            <h3>Personal Portfolio</h3>
+            <p>
+                A personal portfolio website showcasing my
+                introduction, skills and contact information.
+            </p>
+            <a href="index.html" class="project-btn">View Portfolio</a>
+        </div>
+
+        <div class="project-card">
+            <h3>To-Do List Application</h3>
+            <p>
+                A task management application that allows users
+                to add, complete and delete daily tasks.
+            </p>
+            <a href="todo.html" class="project-btn">View Project</a>
+        </div>
+
+        <div class="project-card">
+            <h3>Product Listing Website</h3>
+            <p>
+                A product listing page with search, category
+                filtering and sorting by price and rating.
+            </p>
+            <a href="products.html" class="project-btn">View Project</a>
+        </div>
+
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+
+    <form id="contactForm">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+
+    <p id="message"></p>
+</section>
+
+<footer>
+    <p>© 2026 My Portfolio. All Rights Reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
